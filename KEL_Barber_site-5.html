@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>K.E.L Barber — Polygone Nord</title>
+<meta name="description" content="K.E.L Barber — Barber à Polygone Nord, Perpignan. Prenez rendez-vous en ligne.">
+<style>
+:root{--bg:#08090b;--card:#111318;--text:#f5f5f5;--muted:#a7a9ae;--accent:#d7b56d;--line:#25272d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif}
+header{min-height:92vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:35px 20px;
+background:radial-gradient(circle at 50% 20%,#222631 0,#0b0c0f 45%,#08090b 75%)}
+.wrap{max-width:900px;margin:auto}.logo{width:90px;height:90px;border:1px solid var(--accent);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 25px;font-weight:800;letter-spacing:2px;color:var(--accent)}
+h1{font-size:clamp(42px,9vw,86px);margin:0;letter-spacing:5px}.gold{color:var(--accent)}.tag{font-size:20px;color:var(--muted);margin:18px 0 30px}
+.btn{display:inline-block;padding:16px 28px;border-radius:999px;text-decoration:none;font-weight:800;margin:6px;transition:.2s}
+.primary{background:var(--accent);color:#111}.secondary{border:1px solid #555;color:#fff}.btn:hover{transform:translateY(-2px)}
+section{padding:70px 20px}.container{max-width:1050px;margin:auto}h2{text-align:center;font-size:34px;margin:0 0 35px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}.price{float:right;color:var(--accent);font-weight:800}.card h3{margin:0 0 10px}.card p{color:var(--muted);margin:0}
+.booking{background:#0d0f13;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+form{max-width:620px;margin:auto}.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:600px){.row{grid-template-columns:1fr}}
+label{display:block;margin:14px 0 7px;font-weight:700}input,select,textarea{width:100%;padding:14px;border-radius:12px;border:1px solid #30333a;background:#17191e;color:#fff;font-size:16px}textarea{min-height:100px;resize:vertical}
+.service-list{display:grid;gap:9px}.service-option{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:10px;margin:0;padding:13px 14px;border:1px solid #30333a;border-radius:12px;background:#17191e;cursor:pointer}.service-option input{width:18px;height:18px;margin:0;accent-color:var(--accent)}.service-option strong{color:var(--accent)}.total{text-align:right;font-size:20px;margin-top:14px}.total strong{color:var(--accent)}
+.note{text-align:center;color:var(--muted);font-size:14px;margin-top:15px}footer{text-align:center;padding:35px 20px;color:var(--muted);border-top:1px solid var(--line)}
+.badge{display:inline-block;border:1px solid #3a3c42;border-radius:999px;padding:8px 13px;margin:4px;color:#ddd}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo">K.E.L</div>
+    <h1>K.E.L <span class="gold">BARBER</span></h1>
+    <p class="tag">Votre barber à <strong>Polygone Nord — Perpignan</strong></p>
+    <a class="btn primary" href="#rdv">PRENDRE RENDEZ-VOUS</a>
+    <a class="btn secondary" href="#prestations">VOIR LES PRESTATIONS</a>
+    <div style="margin-top:28px">
+      <span class="badge">✂️ Coupes homme</span>
+      <span class="badge">🧔 Barbe</span>
+      <span class="badge">✨ Soins</span>
+    </div>
+  </div>
+</header>
+
+<section id="prestations">
+<div class="container">
+<h2>Prestations & tarifs</h2>
+<div class="grid">
+  <div class="card"><h3>Coupe <span class="price">15 €</span></h3><p>Coupe homme et finition.</p></div>
+  <div class="card"><h3>Coupe + barbe <span class="price">20 €</span></h3><p>Coupe + taille et finition de la barbe.</p></div>
+  <div class="card"><h3>Coupe transformation <span class="price">20 €</span></h3><p>Transformation complète de la coupe.</p></div>
+  <div class="card"><h3>Barbe seule <span class="price">10 €</span></h3><p>Taille, contours et finition.</p></div>
+  <div class="card"><h3>Shampooing <span class="price">5 €</span></h3><p>Shampooing adapté.</p></div>
+  <div class="card"><h3>Soin cheveux <span class="price">5 €</span></h3><p>Soin adapté aux cheveux.</p></div>
+  <div class="card"><h3>Soin barbe <span class="price">6 €</span></h3><p>Soin et entretien de la barbe.</p></div>
+  <div class="card"><h3>Soin visage <span class="price">5 €</span></h3><p>Soin visage pour compléter la prestation.</p></div>
+  <div class="card"><h3>Pack Luxe <span class="price">30 €</span></h3><p>Coupe + barbe + soins + shampooing.</p></div>
+  <div class="card"><h3>Coupe enfant <span class="price">12,50 €</span></h3><p>Coupe enfant.</p></div>
+</div>
+</div>
+</section>
+
+<section id="rdv" class="booking">
+<div class="container">
+<h2>Prendre rendez-vous</h2>
+<form id="bookingForm">
+  <div class="row">
+    <div><label for="name">Prénom</label><input id="name" required placeholder="Ton prénom"></div>
+    <div><label for="phone">Téléphone</label><input id="phone" required placeholder="06..."></div>
+  </div>
+  <label>Prestations <span style="color:var(--muted);font-weight:400">(jusqu’à 3)</span></label>
+  <div id="services" class="service-list">
+    <label class="service-option"><input type="checkbox" name="service" value="Coupe" data-price="15"> <span>Coupe</span><strong>15 €</strong></label>
+    <label class="service-option"><input type="checkbox" name="service" value="Coupe + barbe" data-price="20"> <span>Coupe + barbe</span><strong>20 €</strong></label>
+    <label class="service-option"><input type="checkbox" name="service" value="Coupe transformation" data-price="20"> <span>Coupe transformation</span><strong>20 €</strong></label>
+    <label class="service-option"><input type="checkbox" name="service" value="Barbe seule" data-price="10"> <span>Barbe seule</span><strong>10 €</strong></label>
+    <label class="service-option"><input type="checkbox" name="service" value="Shampooing" data-price="5"> <span>Shampooing</span><strong>5 €</strong></label>
+    <label class="service-option"><input type="checkbox" name="service" value="Soin cheveux" data-price="5"> <span>Soin cheveux</span><strong>5 €</strong></label>
+    <label class="service-option"><input type="checkbox" name="service" value="Soin barbe" data-price="6"> <span>Soin barbe</span><strong>6 €</strong></label>
+    <label class="service-option"><input type="checkbox" name="service" value="Soin visage" data-price="5"> <span>Soin visage</span><strong>5 €</strong></label>
+    <label class="service-option"><input type="checkbox" name="service" value="Pack Luxe" data-price="30"> <span>Pack Luxe</span><strong>30 €</strong></label>
+    <label class="service-option"><input type="checkbox" name="service" value="Coupe enfant" data-price="12.5"> <span>Coupe enfant</span><strong>12,50 €</strong></label>
+  </div>
+  <div id="total" class="total">Total : <strong>0 €</strong></div>
+  <div class="row">
+    <div><label for="date">Date souhaitée</label><input id="date" type="date" required></div>
+    <div><label for="time">Heure souhaitée</label><input id="time" type="time" required></div>
+  </div>
+  <label for="message">Message (facultatif)</label>
+  <textarea id="message" placeholder="Une précision ?"></textarea>
+  <button class="btn primary" type="submit" style="border:0;cursor:pointer;width:100%;margin:20px 0 0">ENVOYER LA DEMANDE</button>
+  <p class="note">Le bouton prépare automatiquement une demande de rendez-vous. Le numéro WhatsApp du barber doit être renseigné dans le code.</p>
+</form>
+</div>
+</section>
+
+<section>
+<div class="container" style="text-align:center">
+<h2>Retrouve K.E.L Barber</h2>
+<p style="color:var(--muted);font-size:18px">📍 Polygone Nord — Perpignan</p>
+<p style="color:var(--muted)">Un espace barber pensé pour des coupes propres, des finitions nettes et un vrai moment de détente.</p>
+</div>
+</section>
+
+<footer>
+  <strong>K.E.L BARBER</strong> · Polygone Nord — Perpignan<br>
+  <span>© 2026 K.E.L Barber</span>
+</footer>
+
+<script>
+/* REMPLACE CE NUMÉRO PAR LE NUMÉRO WHATSAPP DE K.E.L BARBER,
+   au format international sans + ni espaces, ex: 33612345678 */
+const WHATSAPP_NUMBER = "33600000000";
+
+const checkboxes=[...document.querySelectorAll('input[name="service"]')];
+const totalEl=document.querySelector('#total strong');
+checkboxes.forEach(cb=>cb.addEventListener('change',()=>{
+  const checked=checkboxes.filter(x=>x.checked);
+  if(checked.length>3){ cb.checked=false; alert('Tu peux choisir jusqu’à 3 prestations.'); return; }
+  const total=checked.reduce((sum,x)=>sum+Number(x.dataset.price),0);
+  totalEl.textContent=total.toLocaleString('fr-FR',{minimumFractionDigits:2,maximumFractionDigits:2})+' €';
+}));
+
+document.getElementById("bookingForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  const name=document.getElementById("name").value;
+  const phone=document.getElementById("phone").value;
+  const selected=[...document.querySelectorAll('input[name="service"]:checked')];
+  const service=selected.map(x=>x.value).join(" + ");
+  const total=selected.reduce((sum,x)=>sum+Number(x.dataset.price),0);
+  const date=document.getElementById("date").value;
+  const time=document.getElementById("time").value;
+  if(selected.length===0){ alert("Choisis au moins une prestation."); return; }
+  const message=document.getElementById("message").value;
+  const text =
+`Bonjour K.E.L Barber 👋
+
+Je souhaite prendre rendez-vous.
+
+Prénom : ${name}
+Téléphone : ${phone}
+Prestations : ${service}
+Total : ${total.toLocaleString("fr-FR",{minimumFractionDigits:2,maximumFractionDigits:2})} €
+Date : ${date}
+Heure : ${time}${message ? "\nMessage : "+message : ""}
+
+Merci !`;
+  window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(text),"_blank");
+});
+</script>
+</body>
+</html>
